@@ -118,3 +118,10 @@ docker compose up -d
 curl -s -X GET http://localhost:8000/api/sessions \
   -H "Authorization: Bearer $TOKEN"
 ```
+## Health Check
+
+Verify the server is running with:
+
+    curl -i [http://127.0.0.1:5001/health](http://127.0.0.1:5001/health)
+
+Expected response: `HTTP/1.1 200 OK` with JSON body `{"status":"ok"}`.
